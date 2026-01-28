@@ -1,0 +1,8 @@
+{
+  "name": "ttc",
+  "private": true,
+  "workspaces": [
+    "engine",
+    "web"
+  ]
+}
