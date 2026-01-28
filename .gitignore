@@ -1,6 +1,9 @@
 node_modules
 .pnpm-debug.log
 .DS_Store
+.codex/
+.agent/
+.agents/
 .env.local
 .env.*.local
 coverage
